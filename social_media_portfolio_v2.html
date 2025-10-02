@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #667eea;
+            text-align: center;
+        }
+        
+        .subtitle {
+            text-align: center;
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 50px;
+        }
+        
+        .results-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .results-section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .stat-card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+        
+        .strategy-section {
+            margin: 50px 0;
+        }
+        
+        .strategy-section h2 {
+            font-size: 1.8em;
+            margin-bottom: 30px;
+            color: #667eea;
+            text-align: center;
+        }
+        
+        .tactics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .tactic-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .tactic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+            border-color: #667eea;
+        }
+        
+        .tactic-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .tactic-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .tactic-description {
+            font-size: 0.9em;
+            color: #666;
+        }
+        
+        .value-prop {
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .value-prop h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        
+        .value-prop p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .tactics-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Social Media Management</h1>
+        <p class="subtitle">Driving measurable results in an ever-changing digital landscape</p>
+        
+        <div class="results-section">
+            <h2>Recent Results</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-number">+33,281</span>
+                    <span class="stat-label">Page Views in 28 Days</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">107%</span>
+                    <span class="stat-label">Increase in Reach</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">54%</span>
+                    <span class="stat-label">Growth in Interactions</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="strategy-section">
+            <h2>How I Achieve These Results</h2>
+            <p style="text-align: center; margin-bottom: 30px; color: #666;">
+                Strategic social media management requires more than just posting content. I combine digital and traditional marketing tactics to build authentic engagement and measurable growth.
+            </p>
+            
+            <div class="tactics-grid">
+                <div class="tactic-card">
+                    <div class="tactic-icon">🎯</div>
+                    <div class="tactic-title">Paid Advertising</div>
+                    <div class="tactic-description">Targeted campaigns that reach the right audiences at the right time</div>
+                </div>
+                
+                <div class="tactic-card">
+                    <div class="tactic-icon">🎤</div>
+                    <div class="tactic-title">Community Speaking</div>
+                    <div class="tactic-description">Building authentic connections through in-person engagement</div>
+                </div>
+                
+                <div class="tactic-card">
+                    <div class="tactic-icon">📰</div>
+                    <div class="tactic-title">Media Outreach</div>
+                    <div class="tactic-description">Securing press coverage and amplifying brand stories</div>
+                </div>
+                
+                <div class="tactic-card">
+                    <div class="tactic-icon">💬</div>
+                    <div class="tactic-title">Strategic Interviews</div>
+                    <div class="tactic-description">Creating compelling content through authentic conversations</div>
+                </div>
+                
+                <div class="tactic-card">
+                    <div class="tactic-icon">📊</div>
+                    <div class="tactic-title">Data-Driven Strategy</div>
+                    <div class="tactic-description">Using analytics to optimize performance and ROI</div>
+                </div>
+                
+                <div class="tactic-card">
+                    <div class="tactic-icon">🤖</div>
+                    <div class="tactic-title">AI Integration</div>
+                    <div class="tactic-description">Staying ahead of trends and leveraging emerging tools</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="value-prop">
+            <h2>The Bottom Line</h2>
+            <p>
+                I don't just manage social media—I integrate it with traditional marketing tactics to drive real business results. From paid advertising to community engagement, from media outreach to strategic content creation, I bring a holistic approach that delivers measurable growth and authentic audience connections.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
